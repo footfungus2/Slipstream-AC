@@ -140,7 +140,7 @@ JSON={parse=function(tag)
   return {tag_name=tag,prerelease=tag=='v5.0.0',draft=tag=='v6.0.0',html_url='https://example.org'}
 end}
 click('updates')
-assert(requests==0 and shown['Slipstream  v1.4.0'])
+assert(requests==0 and shown['Slipstream  v1.0.0'])
 click('check') click('check')
 assert(requests==1)
 local function finish(code,tag)
@@ -151,7 +151,7 @@ finish(200,'v1.10.0')
 assert(shown['Available  v1.10.0'] and not opened)
 click('releases')
 assert(opened:match('^https://github%.com/footfungus2/Slipstream%-AC/releases/tag/v1%.10%.0$'))
-for _,v in ipairs({'v1.4.0','1.3.9','v0.99.99'}) do
+for _,v in ipairs({'v1.0.0','1.0.0','v0.99.99'}) do
   script.update(6) click('check') finish(200,v)
   assert(shown['Up to date.'])
 end
@@ -171,8 +171,8 @@ local stale=callback
 script.update(16) click('none')
 assert(shown['Request timed out. Try again.'])
 click('check') stale(nil,{status=200,body='v3.0.0'})
-finish(200,'v1.4.1')
-assert(shown['Available  v1.4.1'])
+finish(200,'v1.0.1')
+assert(shown['Available  v1.0.1'])
 script.update(6) click('check') callback('offline') click('none')
 assert(shown['Offline or unavailable. Try again later.'])
 """)

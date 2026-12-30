@@ -1,6 +1,6 @@
-# RX 6700 XT verification (1.0 baseline)
+# RX 6700 XT verification · pre-release testing
 
-Version 1.1 retains the native DLL. The new Lua panel and installer were tested separately with LuaJIT and a temporary game folder. The hashes and cockpit test below are for 1.0.
+These measurements and hashes come from a development build with a standalone installer. The public release uses a Content Manager ZIP. See the [release notes](https://github.com/footfungus2/Slipstream-AC/releases/latest) for the current ZIP checksum.
 
 The tests ran on a Radeon RX 6700 XT with one 1920 × 1080, 60 Hz SDR display, Windows 11 x64 and CSP 0.3.1. The packaged executable and game-local DLL are identified at the end of this report.
 
@@ -60,7 +60,7 @@ The overlay test uses an artificial readout with single-pixel strokes, slanted l
 - Installer tests used a temporary fake game tree. They checked foreign DLL refusal, preservation of unrelated files, Unicode and comments, updating every preset, exact restoration, later user changes, modified package files, duplicate INI sections and keys, rollback and retry.
 - The delivered manager recognized the final installation and selected Quality and Auto. Restore records matched the pre-install hashes of video.ini, graphics_adjustments.ini and dxgi_tweaks.ini. The saved race, audio, existing upscaler and CSP binaries were unchanged.
 
-## Delivered file hashes
+## Historical build hashes
 
 SHA-256 values for the tested build follow. A local rebuild of the C# package can have different assembly metadata.
 

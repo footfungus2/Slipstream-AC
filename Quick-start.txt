@@ -1,4 +1,4 @@
-SLIPSTREAM 1.4.0   /   ASSETTO CORSA
+SLIPSTREAM 1.0.0   /   ASSETTO CORSA
 https://github.com/footfungus2/Slipstream-AC
 
 INSTALL WITH CONTENT MANAGER

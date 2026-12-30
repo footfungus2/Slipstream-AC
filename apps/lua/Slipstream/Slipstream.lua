@@ -169,7 +169,7 @@ local function persistScale()
   return true
 end
 -- Release checks run only on an explicit click. No game state is sent.
-local installedVersion = '1.4.0'
+local installedVersion = '1.0.0'
 local repository = 'footfungus2/Slipstream-AC'
 local releases = 'https://github.com/'..repository..'/releases'
 local check = {status='Ready to check GitHub.', pending=false, elapsed=0, id=0, cooldown=0}

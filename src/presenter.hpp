@@ -136,7 +136,7 @@ struct Presenter {
         check(adapter->GetDesc(&info),"GPU details");
         char gpu[256]{};
         WideCharToMultiByte(CP_UTF8,0,info.Description,-1,gpu,sizeof(gpu),nullptr,nullptr);
-        log("Slipstream 1.4.0 / Direct3D 11. GPU %s, %04X:%04X, %llu MiB. Desktop %ux%u %u Hz.",
+        log("Slipstream 1.0.0 / Direct3D 11. GPU %s, %04X:%04X, %llu MiB. Desktop %ux%u %u Hz.",
             gpu,info.VendorId,info.DeviceId,(unsigned long long)(info.DedicatedVideoMemory>>20),
             monitor.desktop.x,monitor.desktop.y,monitor.hz);
         wchar_t name[1024]{};

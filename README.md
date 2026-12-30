@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/footfungus2/Slipstream-AC/releases/latest/download/Slipstream-AC.zip"><strong>Download Slipstream-AC.zip ↓</strong></a>
-  &nbsp; · &nbsp; <a href="https://github.com/footfungus2/Slipstream-AC/releases">Release notes</a>
+  &nbsp; · &nbsp; <a href="https://github.com/footfungus2/Slipstream-AC/releases/tag/v1.0.0">v1.0.0 · First release</a>
   &nbsp; · &nbsp; <a href="#install-with-content-manager">Install</a>
   &nbsp; · &nbsp; <a href="#troubleshooting">Troubleshooting</a>
   &nbsp; · &nbsp; <a href="https://github.com/footfungus2/Slipstream-AC/issues">Report an issue</a>

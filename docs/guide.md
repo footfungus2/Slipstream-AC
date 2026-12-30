@@ -37,7 +37,7 @@ For a **manual update**, close the game and replace only the previously installe
 - The in-game **Frame generation** tab saves local preferences. The **Upscaling** tab also changes scaling keys in the user's CSP `graphics_adjustments.ini`. Save your CSP preset first. Removing the ZIP alone cannot restore that preset.
 - Keep the game at the display's native resolution and choose a render scale from Slipstream. Other video presets may overwrite CSP values when the next session starts. Check **Now** in the Upscaling tab.
 - For a clean comparison, use Spatial → Native, sharpness 0% and generation Off. Test the same camera on the same replay after changing one variable at a time.
-- The [GitHub Releases API](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) is contacted only by **Check for updates**. The app compares numeric stable tags such as `v1.4.0` and opens only the configured repository's release pages. There is no background updater.
+- The [GitHub Releases API](https://docs.github.com/en/rest/releases/releases#get-the-latest-release) is contacted only by **Check for updates**. The app compares numeric stable tags such as `v1.0.0` and opens only the configured repository's release pages. There is no background updater.
 
 ## Build on Windows
 
@@ -52,7 +52,7 @@ The build compiles ten shader entry points, links the renderer, runs GPU checks 
 - Use `-SkipTests` to skip hardware tests while keeping ZIP validation.
 - Run `python.exe tools/package_zip.py` to repackage after a documentation or Lua edit. Rebuild after shader or C++ changes.
 - To run panel tests, install `lupa==2.9` in a Python virtual environment and run `python.exe tests/panel.py`. The simulated CSP app tests versions, errors and timeouts without contacting GitHub.
-- `python.exe tests/session_stats.py` summarizes the [historical 1.0 test data](../tests/RESULTS.md). For procedural GPU test frames, run `build/SlipstreamGPU.exe --dump` in a scratch directory.
+- `python.exe tests/session_stats.py` summarizes the [pre-release test data](../tests/RESULTS.md). For procedural GPU test frames, run `build/SlipstreamGPU.exe --dump` in a scratch directory.
 
 ## Render path
 

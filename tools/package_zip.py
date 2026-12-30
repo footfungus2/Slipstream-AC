@@ -34,6 +34,9 @@ def contents():
                           for name in NOTICES)
     icon = (app / 'icon.png').read_bytes()
     dll = (BUILD / 'probe/dxgi.dll').read_bytes()
+    if (b'Slipstream ' + version[1] + b' / Direct3D 11' not in dll
+            or not (ROOT / 'Quick-start.txt').read_bytes().startswith(b'SLIPSTREAM ' + version[1] + b' ')):
+        raise ValueError('Rebuild the renderer and match the quick start to the manifest version')
     pe = int.from_bytes(dll[60:64], 'little')
     if (dll[:2] != b'MZ' or dll[pe:pe+6] != b'PE\x00\x00\x64\x86'
             or not int.from_bytes(dll[pe+22:pe+24], 'little') & 0x2000):
