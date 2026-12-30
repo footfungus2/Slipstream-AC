@@ -1,0 +1,14 @@
+/build/
+__pycache__/
+*.py[cod]
+*.ppm
+/preview*.png
+*.log
+*.exe
+*.dll
+*.zip
+.env*
+.vs/
+.vscode/
+Thumbs.db
+.DS_Store

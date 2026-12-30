@@ -1,0 +1,43 @@
+SLIPSTREAM 1.4.0   /   ASSETTO CORSA
+https://github.com/footfungus2/Slipstream-AC
+
+INSTALL WITH CONTENT MANAGER
+1. Close the game. Download Slipstream-AC.zip from the latest GitHub release.
+2. Check your Assetto Corsa folder for an existing dxgi.dll. If you used
+   the older Slipstream installer, use its Restore function first. If the
+   DLL belongs to another mod, disable that mod first. Never overwrite it.
+3. Drag the unopened ZIP into Content Manager. Open the install queue in
+   the top right and install Slipstream as a mod. Enable it in Mods if
+   necessary. The renderer and Lua app must both be installed.
+4. Use 64-bit Assetto Corsa, CSP, a single SDR screen, desktop resolution
+   and non-exclusive fullscreen. For scaling, enable post-processing,
+   FXAA and CSP Graphics Adjustments. Back up your current CSP preset.
+5. Start practice. Open Slipstream from the right app bar. Enable the
+   Slipstream Lua app in Content Manager if it is missing.
+
+FIRST DRIVE
+Auto adds frames when the base frame rate is below refresh and high enough
+for interpolation. 2× requests a midpoint between real frames. Off keeps
+only real frames. Ctrl + Shift + G toggles forced generation and Off.
+The Real counter counts game frames. Submitted includes generated frames.
+Refresh rate still limits how many complete frames your screen can show.
+
+Open Upscaling and start with Spatial or Temporal and Quality. Select
+Set up CSP scaling, then Confirm CSP scaling if asked. Save settings and
+restart the session. This changes CSP scaling globally. The Now line
+shows the current scene resolution. On a 1080p display, Performance uses
+1280 × 720, Balanced uses 1440 × 810 and Quality uses 1600 × 900.
+SSAA 125% renders 2400 × 1350 and downsamples it for cleaner edges.
+FSR 2 and FSR 3.1 use CSP Extra FX and may require optional CSP files.
+
+If names smear, choose HUD protection > Names. It can catch bright
+track markings as well. Lower sharpness if the image looks grainy.
+Check server rules before multiplayer. Do not stack frame generators.
+
+UPDATE OR REMOVE
+Updates > Check for updates checks GitHub only when clicked. Download
+the new Slipstream-AC.zip, close the game, disable the mod and reinstall it.
+To remove, close the game and disable Slipstream in Content Manager's
+Mods page before deleting the package. If you changed scaling, restore
+your previous CSP preset. Personal settings and logs remain in the
+game folder under Slipstream. Keep these if you plan to reinstall.

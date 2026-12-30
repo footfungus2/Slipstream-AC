@@ -1,0 +1,22 @@
+LIBRARY dxgi.dll
+EXPORTS
+    ApplyCompatResolutionQuirking=sys_ApplyCompatResolutionQuirking @1
+    CompatString=sys_CompatString @2
+    CompatValue=sys_CompatValue @3
+    DXGIDumpJournal=sys_DXGIDumpJournal @4
+    PIXBeginCapture=sys_PIXBeginCapture @5
+    PIXEndCapture=sys_PIXEndCapture @6
+    PIXGetCaptureState=sys_PIXGetCaptureState @7
+    SetAppCompatStringPointer=sys_SetAppCompatStringPointer @8
+    UpdateHMDEmulationStatus=sys_UpdateHMDEmulationStatus @9
+    CreateDXGIFactory=slipFactory @10
+    CreateDXGIFactory1=slipFactory1 @11
+    CreateDXGIFactory2=slipFactory2 @12
+    DXGID3D10CreateDevice=sys_DXGID3D10CreateDevice @13
+    DXGID3D10CreateLayeredDevice=sys_DXGID3D10CreateLayeredDevice @14
+    DXGID3D10GetLayeredDeviceSize=sys_DXGID3D10GetLayeredDeviceSize @15
+    DXGID3D10RegisterLayers=sys_DXGID3D10RegisterLayers @16
+    DXGIDeclareAdapterRemovalSupport=sys_DXGIDeclareAdapterRemovalSupport @17
+    DXGIDisableVBlankVirtualization=sys_DXGIDisableVBlankVirtualization @18
+    DXGIGetDebugInterface1=sys_DXGIGetDebugInterface1 @19
+    DXGIReportAdapterConfiguration=sys_DXGIReportAdapterConfiguration @20

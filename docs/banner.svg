@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 330" width="1280" height="330">
+  <title>Slipstream · Frame generation and upscaling for Assetto Corsa</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#0c1016"/><stop offset=".6" stop-color="#151c24"/><stop offset="1" stop-color="#30373f"/>
+    </linearGradient>
+    <linearGradient id="kerb" x2="0" y2="1">
+      <stop stop-color="#fb5122"/><stop offset=".7" stop-color="#ff853e"/><stop offset="1" stop-color="#ff5424"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 5V0H5M0 27V32H5M27 0H32V5M27 32H32V27" stroke="#b7c7d5" stroke-opacity=".12" fill="none"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="#0d1117"/><stop offset=".47" stop-color="#0d1117" stop-opacity=".82"/><stop offset=".68" stop-color="#0d1117" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1280" height="330" fill="url(#sky)"/>
+  <rect width="1280" height="330" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M720 375L984 207C1123 119 854 130 1010 47L1170 -38" stroke="#070a0e" stroke-width="140"/>
+    <path d="M720 375L984 207C1123 119 854 130 1010 47L1170 -38" stroke="#697583" stroke-width="135"/>
+    <path d="M720 375L984 207C1123 119 854 130 1010 47L1170 -38" stroke="#10151c" stroke-width="132"/>
+    <path d="M720 375L984 207C1123 119 854 130 1010 47L1170 -38" stroke="#29313a" stroke-width="94"/>
+    <path d="M720 375L984 207C1123 119 854 130 1010 47L1170 -38" stroke="#131920" stroke-width="86"/>
+    <path d="M615 438L963 204C1097 120 825 126 1011 37L1190 -55" stroke="#fa5e26" stroke-opacity=".14" stroke-width="34"/>
+    <path d="M615 438L963 204C1097 120 825 126 1011 37L1190 -55" stroke="url(#kerb)" stroke-width="12"/>
+    <path d="M644 438L979 205C1112 122 843 126 1012 44L1190 -50" stroke="#ff8044" stroke-width="4"/>
+    <path d="M700 438L1002 207C1128 120 870 129 1014 55L1190 -38" stroke="#e5edf4" stroke-width="3"/>
+    <path d="M832 412L1013 248C1100 189 1048 151 1021 129" stroke="#74808d" stroke-width="3" stroke-dasharray="9 11"/>
+    <path d="M1101 365L1343 208M1113 365L1355 208M1125 365L1367 208" stroke="#ff7941" stroke-width="3" opacity=".5"/>
+  </g>
+  <rect width="1280" height="330" fill="url(#fade)"/>
+  <g transform="translate(65 70)" fill="#fbfcfe">
+    <path d="M0 25L14 0H22L8 25Z"/><path fill="#ff7239" d="M11 25L25 0H33L19 25ZM22 25L36 0H44L30 25Z"/>
+    <text x="59" y="20" font-family="Arial, sans-serif" font-size="19" font-weight="bold" letter-spacing="4">ASSETTO CORSA</text>
+  </g>
+  <g fill="#f5f7fa" transform="translate(76 130) skewX(-13) scale(1.13 1.1)" fill-rule="evenodd">
+    <path id="s" d="M54 0H11L0 11V35L8 42H36V54H0V70H44L55 59V34L47 27H19V16H54Z"/>
+    <path transform="translate(61)" d="M0 0H20V53H49V70H0Z"/>
+    <path transform="translate(116)" d="M0 0H20V70H0Z"/>
+    <path transform="translate(143)" d="M0 0H46L55 9V38L45 48H20V70H0ZM20 16V32H36V16Z"/>
+    <path transform="translate(204)" d="M54 0H11L0 11V35L8 42H36V54H0V70H44L55 59V34L47 27H19V16H54Z"/>
+    <path transform="translate(264)" d="M0 0H56V17H38V70H18V17H0Z"/>
+    <path transform="translate(325)" d="M0 0H46L55 9V35L45 44L59 70H37L25 46H20V70H0ZM20 16V31H36V16Z"/>
+    <path transform="translate(389)" d="M0 0H51V16H20V27H46V42H20V54H51V70H0Z"/>
+    <path transform="translate(444)" d="M0 70L16 0H49L65 70H44L42 57H23L20 70ZM26 41H39L34 16H31Z"/>
+    <path transform="translate(514)" d="M0 0H25L36 32L47 0H72V70H53V31L41 63H31L19 31V70H0Z"/>
+  </g>
+  <text x="61" y="261" fill="#bac6d3" font-family="Arial, sans-serif" font-size="25" letter-spacing="1">Frame generation and upscaling</text>
+</svg>
